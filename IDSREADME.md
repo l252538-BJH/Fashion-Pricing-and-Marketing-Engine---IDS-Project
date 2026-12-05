@@ -44,19 +44,18 @@ Key Capabilities:
 
 📊 Preprocessed Dataset:  <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp.csv">Preprocessed-Visualisations</a>
 
- <a href = "[https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp.csv](https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp_ml_encoded.csv)">Preprocessed-Machine-Learning</a>
+ <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp_ml_encoded.csv">Preprocessed-Machine-Learning</a>
 
 
-
-📓 Data Scraping :  <a href = "[https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp.csv](https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp_ml_encoded.csv)">Preprocessed-Machine-Learning</a>
+📓 Data Scraping :  <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp_ml_encoded.csv)">Preprocessed-Machine-Learning</a>
 
 
 📓 Preprocessing Notebooks: <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/FP(FINAL).ipynb">Final-Preprocessing-Notebook</a>
 
 
-🧠 Model Training Notebooks: <a href = "[[https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp.csv](https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp_ml_encoded.csv)](https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/deployment(updated%20verison).ipynb)">Model-Deployment</a>
+🧠 Model Training Notebooks: <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/deployment(updated%20verison).ipynb">Model-Deployment</a>
 
-Final File: <a href = "[[[https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp.csv](https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp_ml_encoded.csv)](https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/deployment(updated%20verison).ipynb)](https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/finalApp.py)">Final-App</a>
+Final File: <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/finalApp.py">Final-App</a>
 
 
 🏗️ End-to-End Project Pipeline

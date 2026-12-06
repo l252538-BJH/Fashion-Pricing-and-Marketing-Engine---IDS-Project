@@ -32,7 +32,7 @@ Key Capabilities:
  <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp_ml_encoded.csv">Preprocessed-Machine-Learning</a>
 
 
-📓 Data Scraping :  <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/fp_ml_encoded.csv)">Preprocessed-Machine-Learning</a>
+📓 Data Scraping :  <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/1c2a446af079bc739019fd20446e40d874633cfd/scraping_data.ipynb">Preprocessed-Machine-Learning</a>
 
 
 📓 Preprocessing Notebooks: <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/FP(FINAL).ipynb">Final-Preprocessing-Notebook</a>

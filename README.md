@@ -23,7 +23,7 @@ Key Capabilities:
 
 🔗 Quick Links & Resources: 
 
-🌐 Live Deployed Website (Streamlit Cloud): <a href = "https://fashion-pricing-and-marketing-engine---ids-project-3h47miixjvk.streamlit.app/">Fashion-Pricing-Engine</a>
+🌐 Live Deployed Website (Streamlit Cloud): <a href = "https://fashion-pricing-and-marketing-engine---ids-project-bvf9w8dg7yr.streamlit.app/">Fashion-Pricing-Engine</a>
 
 📊 Raw Dataset: <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/raw_dataset%20(1).csv">Raw Dataset</a>
 
@@ -42,7 +42,7 @@ Key Capabilities:
 
    Model Training and Evaluation: <a href="https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/c448416244c024e93e51df32768c3572e6a15b99/Pakistani_Fabric_Price_Prediction.ipynb">Model training and evaluation</a>
 
-Final File: <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/finalApp.py">Final-App</a>
+Final File: <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/finalApp3.py">Final-App</a>
 
 
 🏗️ End-to-End Project Pipeline
@@ -86,7 +86,7 @@ Multi-Brand Price Comparison
 
 Business / Market Entry Pricing
 
-Silhouette Classification
+Price-Tier Classification
 
 Collection Clustering
 

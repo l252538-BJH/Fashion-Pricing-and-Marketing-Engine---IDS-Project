@@ -40,6 +40,8 @@ Key Capabilities:
 
 🧠 Model Training Notebooks: <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/deployment(updated%20verison).ipynb">Model-Deployment</a>
 
+   Model Training and Evaluation: <a href="https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/c448416244c024e93e51df32768c3572e6a15b99/Pakistani_Fabric_Price_Prediction.ipynb">Model training and evaluation</a>
+
 Final File: <a href = "https://github.com/l252538-BJH/Fashion-Pricing-and-Marketing-Engine---IDS-Project/blob/main/finalApp.py">Final-App</a>
 
 
